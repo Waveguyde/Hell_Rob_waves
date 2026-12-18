@@ -3,3 +3,11 @@ data/
 
 # Ignore large scientific files
 *.nc
+
+# Ignore the local Python environment
+/hell_waves/
+
+# Ignore files that Python and Jupyter create automatically
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
