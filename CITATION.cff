@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata from this file."
+type: software
+title: "Middle atmospheric gravity wave sources maintain the austral mesospheric polar vortex in high-resolution UA-ICON model"
+version: "1.0.0"
+authors:
+  - family-names: Garny
+    given-names: Hella
+    orcid: "https://orcid.org/0000-0003-4960-2304"
+    affiliation: "Deutsches Zentrum für Luft- und Raumfahrt, Institut für Physik der Atmosphäre, Oberpfaffenhofen, Germany"
+  - family-names: Reichert
+    given-names: Robert
+    orcid: "https://orcid.org/0000-0002-9670-9369"
+    affiliation: "Ludwig-Maximilians-Universität München, Meteorologisches Institut, Munich, Germany"
+abstract: >-
+  Python code to analyse atmospheric gravity waves in UA-ICON model output,
+  developed for Garny and Reichert (in preparation). The module robfft
+  computes 2-D FFTs of the wave fields in (lon, lat) boxes at every altitude:
+  the vertical wavenumber follows from the phase shift between adjacent
+  levels, the intrinsic frequency from the dispersion relation, and the
+  observed frequency from the Doppler shift by the background wind. The
+  script in scripts/ uses this to compute the spectral power of the vertical
+  wind, the momentum fluxes u'w' and u'v' and the mean horizontal and
+  vertical wavelengths as functions of zonal phase speed and altitude. A
+  notebook shows the method with examples.
+keywords:
+  - atmospheric gravity waves
+  - momentum flux
+  - phase speed spectrum
+  - UA-ICON
+  - FFT
+  - middle atmosphere
+license: MIT
+repository-code: "https://github.com/Waveguyde/Hell_Rob_waves"
