@@ -124,15 +124,6 @@ res  = robfft.get_wave_parameters(cart, 'w', dim_z='alt', tapering=True,
 and the spectral power of temperature `ta` as functions of (kx, ky, alt). The docstrings explain all inputs, outputs and
 units.
 
-## Data
-
-The UA-ICON output is not part of this repository. It is available from the authors on
-request.
-
-The example file `ICON_DOM01_HL_20150827T120000Z.nc` contains `u`, `v`, `w`, `temp` and
-`pres` from 27 August 2015, 12 UTC, to 28 August 2015, 06 UTC, every 6 hours, on a
-0.36° longitude-latitude grid with 83 altitudes from 0.4 to 146 km.
-
 ## How to cite
 
 If you use this code, please cite the Zenodo record of the version you used, as well
